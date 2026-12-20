@@ -1,0 +1,16 @@
+{
+  "message_id": "msg-unsub-001",
+  "thread_id": "thread-unsub-001",
+  "from_email": "travis@deckerglobal.example",
+  "from_name": "Travis",
+  "title": "Operations Director",
+  "company": "Decker Global Supply",
+  "domain": "deckerglobal.example",
+  "website": "https://deckerglobal.example",
+  "inbox": "alex@outreach.example",
+  "subject": "Re: Travis",
+  "original_cold_email": "Subject: Travis\n\nTravis,\n\nIf we could help you start conversations with procurement leads at manufacturers through cold email, would it be worth a brief intro?\n\nAlex\nNorthbeam Partners",
+  "prospect_reply": "We don't have a need for this. No need for further emails please.",
+  "website_content": "Not needed for unsubscribe replies.",
+  "sequencer": "instantly"
+}
