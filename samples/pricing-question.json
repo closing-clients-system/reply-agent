@@ -1,0 +1,16 @@
+{
+  "message_id": "msg-pricing-001",
+  "thread_id": "thread-pricing-001",
+  "from_email": "owen@keystonefab.example",
+  "from_name": "Owen",
+  "title": "Managing Partner",
+  "company": "Keystone Fabrication",
+  "domain": "keystonefab.example",
+  "website": "https://keystonefab.example",
+  "inbox": "alex@outreach.example",
+  "subject": "Re: Owen",
+  "original_cold_email": "Subject: Owen\n\nOwen,\n\nIf we could help you start conversations with purchasing managers at equipment makers sourcing custom metal parts through cold email, would it be worth a brief intro?\n\nAlex\nNorthbeam Partners",
+  "prospect_reply": "What's the cost would be the #1 question for me.",
+  "website_content": "keystonefab.example: contract metal fabrication shop producing custom parts, frames and assemblies for equipment makers. B2B, repeat production orders likely above $30K per customer a year (estimate).",
+  "sequencer": "smartlead"
+}

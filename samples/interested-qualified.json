@@ -1,0 +1,16 @@
+{
+  "message_id": "msg-interested-001",
+  "thread_id": "thread-interested-001",
+  "from_email": "daniel@apexindustrial.example",
+  "from_name": "Daniel",
+  "title": "Owner",
+  "company": "Apex Industrial Coatings",
+  "domain": "apexindustrial.example",
+  "website": "https://apexindustrial.example",
+  "inbox": "alex@outreach.example",
+  "subject": "Re: Daniel",
+  "original_cold_email": "Subject: Daniel\n\nDaniel,\n\nIf we could help you start conversations with plant managers at manufacturers planning facility upgrades through cold email, would it be worth a brief intro?\n\nAlex\nNorthbeam Partners",
+  "prospect_reply": "Sure",
+  "website_content": "apexindustrial.example: industrial floor and protective coating contractor serving manufacturing plants, warehouses and food-processing facilities across three states. Lists multi-phase plant projects and repeat maintenance contracts with facility managers. B2B, project values look well above $30K (estimate from project descriptions and case studies).",
+  "sequencer": "plusvibe"
+}
